@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import obrasData from "@/content/obras.json";
 
 export const metadata: Metadata = pageMeta({
-  title: "Obras Concluídas",
+  title: "Obras concluídas",
   description: "Portfólio de grandes obras e projetos de engenharia civil, montagem industrial e infraestrutura da MASTERTOP EMPREENDIMENTOS.",
   path: "/obras",
 });
@@ -15,7 +15,7 @@ export default function Obras() {
     <>
       <Header />
       <main id="conteudo" className="flex-grow">
-        <section className="bg-mastertop-dark/40 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
+        <section className="theme-navy pt-36 sm:pt-44 pb-16 text-center">
           <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Obras Concluídas</h1>
             <p className="text-lg text-slate-400 font-sans animate-fade-in-up delay-100">
@@ -24,11 +24,11 @@ export default function Obras() {
           </div>
         </section>
 
-        <section className="py-24 bg-transparent">
+        <section className="theme-cream py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {obrasData.map((obra) => (
-                <div key={obra.id} className="bg-mastertop-dark/50 border border-white/10 rounded-2xl overflow-hidden hover:border-mastertop-gold/30 transition-all duration-500 group">
+                <div key={obra.id} className="bg-white border border-mastertop-blue/10 shadow-sm rounded-2xl overflow-hidden hover:border-mastertop-gold/30 transition-all duration-500 group">
                   <div className="h-64 relative overflow-hidden">
                     <img 
                       src={obra.image} 

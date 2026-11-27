@@ -6,7 +6,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import PhoneMaskInput from "@/components/PhoneMaskInput";
 
 export const metadata: Metadata = pageMeta({
-  title: "Fale Conosco",
+  title: "Fale conosco",
   description: "Entre em contato com a equipe comercial e técnica da MASTERTOP EMPREENDIMENTOS. Solicite orçamentos, tire dúvidas ou faça parcerias.",
   path: "/contato",
 });
@@ -16,7 +16,7 @@ export default function Contato() {
     <>
       <Header />
       <main id="conteudo" className="flex-grow">
-        <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
+        <section className="theme-navy pt-36 sm:pt-44 pb-16 text-center">
           <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Fale Conosco</h1>
             <p className="text-lg text-slate-400 font-sans animate-fade-in-up delay-100">
@@ -25,7 +25,7 @@ export default function Contato() {
           </div>
         </section>
 
-        <section className="py-24 bg-transparent">
+        <section className="theme-light py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 gap-16">
               <div>

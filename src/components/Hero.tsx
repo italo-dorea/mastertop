@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import DepthFrame from "./DepthFrame";
 
 interface HeroProps {
   title: string;
@@ -8,58 +9,61 @@ interface HeroProps {
   ctaLink: string;
 }
 
+// Hero em azul da marca, sem depender de JavaScript para aparecer (melhora o LCP).
 export default function Hero({ title, subtitle, ctaText, ctaLink }: HeroProps) {
   return (
-    <section className="relative w-full min-h-screen flex items-center overflow-hidden pt-20 sm:pt-28 md:pt-36 lg:pt-44 xl:pt-52 pb-20">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 lg:py-6 w-full">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          
-          {/* Text Content */}
-          <div className="order-2 lg:order-1">
-            <div>
-              <div className="flex items-center gap-3 mb-3">
-                <span className="text-mastertop-gold font-subheading text-sm font-bold tracking-widest uppercase">
-                  Engenharia & Construção
-                </span>
-              </div>
-              
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-heading font-extrabold tracking-tight max-w-xl leading-tight text-white">
-                {title}
-              </h1>
-            </div>
-            
-            <div className="animate-fade-in-up delay-100">
-              <p className="mt-8 text-base sm:text-lg text-slate-300 max-w-lg font-sans leading-relaxed">
-                {subtitle}
-              </p>
-            </div>
-            
-            <div className="animate-fade-in-up delay-200">
-              <div className="mt-10 flex flex-wrap items-center gap-4">
-                <Link
-                  href={ctaLink}
-                  className="group flex items-center gap-2 rounded-xl bg-mastertop-gold px-8 py-4 text-sm font-bold uppercase tracking-wider text-mastertop-dark shadow-lg hover:bg-white hover:text-mastertop-dark hover:scale-105 transition-all duration-300"
-                >
-                  {ctaText}
-                  <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                </Link>
-                <Link
-                  href="/institucional"
-                  className="group flex items-center gap-2 px-6 py-4 text-sm font-bold uppercase tracking-wider text-white/80 hover:text-white transition-all duration-300"
-                >
-                  Quem Somos
-                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </div>
-            </div>
+    <section className="theme-navy relative w-full overflow-hidden pt-32 pb-20 sm:pt-40 lg:pt-44 lg:pb-28">
+      <div className="mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+        {/* Texto */}
+        <div>
+          <div className="animate-fade-in-up">
+            <span className="font-subheading text-sm font-bold uppercase tracking-widest text-mastertop-gold">
+              Engenharia & Construção
+            </span>
+            <h1 className="mt-3 max-w-[680px] bg-gradient-to-r from-white to-[#9B9B9B] bg-clip-text text-4xl font-bold leading-tight tracking-tight text-transparent [text-wrap:balance] sm:text-5xl xl:text-6xl">
+              {title}
+            </h1>
+          </div>
+
+          <p className="animate-fade-in-up delay-100 mt-8 max-w-[680px] text-base leading-relaxed text-slate-300 [text-wrap:pretty] sm:text-lg">
+            {subtitle}
+          </p>
+
+          <div className="animate-fade-in-up delay-200 mt-10 flex flex-wrap items-center gap-4">
+            <Link
+              href={ctaLink}
+              className="group flex items-center gap-2 rounded-xl bg-mastertop-gold px-6 py-3 text-base font-semibold text-mastertop-dark shadow-lg transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] hover:bg-white hover:scale-105 active:scale-[0.98]"
+            >
+              {ctaText}
+              <ArrowRight className="h-5 w-5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </Link>
+            <Link
+              href="/institucional"
+              className="group flex items-center gap-2 rounded-xl px-4 py-3 text-base font-semibold text-white/85 transition-colors duration-500 hover:text-white"
+            >
+              Quem Somos
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </Link>
           </div>
         </div>
-      </div>
 
-      {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10">
-        <div className="w-6 h-10 border-2 border-white/30 rounded-full flex justify-center pt-2 hover:border-white/60 transition-colors">
-          <div className="w-1.5 h-3 bg-white/50 rounded-full animate-scroll-bounce"></div>
+        {/* Foto de obra (flutua levemente, com camadas atrás) */}
+        <div className="relative">
+          <div className="animate-float">
+            <DepthFrame side="left">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
+                <img
+                  src="/images/obras/obra-escoramento-metalico.webp"
+                  alt="Obra de escoramento metálico da Mastertop"
+                  width={1040}
+                  height={780}
+                  fetchPriority="high"
+                  decoding="async"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+            </DepthFrame>
+          </div>
         </div>
       </div>
     </section>

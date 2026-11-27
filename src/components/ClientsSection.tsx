@@ -8,7 +8,7 @@ export default function ClientsSection() {
   ];
 
   return (
-    <section className="py-20 bg-transparent">
+    <section className="theme-cream py-20">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <ScrollReveal className="text-center mb-14">
@@ -32,10 +32,6 @@ export default function ClientsSection() {
                   alt={client.name}
                   className="max-w-[160px] max-h-[60px] object-contain group-hover:scale-110 transition-transform duration-500"
                 />
-                {/* Hover label */}
-                <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 bg-mastertop-dark border border-white/10 text-white text-xs font-subheading font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 whitespace-nowrap">
-                  {client.name}
-                </div>
               </div>
             </ScrollReveal>
           ))}

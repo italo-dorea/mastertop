@@ -5,12 +5,12 @@ import type { Metadata } from "next";
 // principal, altere somente esta constante.
 export const SITE_URL = "https://mastertopempreendimentos.com.br";
 
-export const SITE_NAME = "MASTERTOP EMPREENDIMENTOS";
+export const SITE_NAME = "Mastertop Empreendimentos";
 export const DEFAULT_OG_IMAGE = {
   url: "/og-image.jpg",
   width: 1200,
   height: 630,
-  alt: "MASTERTOP EMPREENDIMENTOS - Engenharia, Construção e Tecnologia",
+  alt: "Mastertop Empreendimentos - Engenharia, construção e tecnologia",
 };
 
 interface PageMetaInput {

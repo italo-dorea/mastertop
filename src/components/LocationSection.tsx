@@ -3,7 +3,7 @@ import ScrollReveal from "./ScrollReveal";
 
 export default function LocationSection() {
   return (
-    <section className="py-24 bg-transparent relative" id="onde-estamos">
+    <section className="theme-cream py-24 relative" id="onde-estamos">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           <ScrollReveal direction="left">

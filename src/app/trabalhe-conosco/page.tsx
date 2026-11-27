@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import PhoneMaskInput from "@/components/PhoneMaskInput";
 
 export const metadata: Metadata = pageMeta({
-  title: "Trabalhe Conosco",
+  title: "Trabalhe conosco",
   description: "Faça parte da equipe que constrói o futuro da infraestrutura e engenharia. Envie seu currículo para a MASTERTOP EMPREENDIMENTOS.",
   path: "/trabalhe-conosco",
 });
@@ -15,7 +15,7 @@ export default function TrabalheConosco() {
     <>
       <Header />
       <main id="conteudo" className="flex-grow">
-        <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
+        <section className="theme-navy pt-36 sm:pt-44 pb-16 text-center">
           <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Trabalhe Conosco</h1>
             <p className="text-lg text-slate-400 font-sans animate-fade-in-up delay-100">
@@ -24,7 +24,7 @@ export default function TrabalheConosco() {
           </div>
         </section>
 
-        <section className="py-20 bg-transparent">
+        <section className="theme-light py-20">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="bg-white/5 border border-white/10 p-8 rounded-2xl">
                <h2 className="text-2xl font-heading font-bold mb-6 text-white">Envie seu currículo</h2>

@@ -1,26 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Montserrat } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "./globals.css";
 import WhatsAppButton from "@/components/WhatsAppButton";
-import SiteBackground from "@/components/SiteBackground";
 import { SITE_URL, SITE_NAME, DEFAULT_OG_IMAGE } from "@/lib/site";
 
-const inter = Inter({
-  variable: "--font-inter",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
-});
-
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
-  subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: "/" },
   title: {
-    default: "MASTERTOP EMPREENDIMENTOS | Engenharia, Construção e Tecnologia",
-    template: "%s | MASTERTOP EMPREENDIMENTOS"
+    default: "Mastertop Empreendimentos | Engenharia, construção e tecnologia",
+    template: "%s | Mastertop Empreendimentos"
   },
   description: "MASTERTOP EMPREENDIMENTOS - Referência nacional em engenharia de alta complexidade, construção civil, montagem industrial, engenharia elétrica e infraestrutura.",
   keywords: ["Mastertop", "GCEC", "Mastertop Empreendimentos", "Empreendimentos", "Engenharia", "Construção Civil", "Instalações Industriais", "Plataformas Petrolíferas", "Engenharia Elétrica", "Tecnologia", "Bahia", "Dias D'Ávila", "Escoramento Metálico", "Escoramento de Valas", "Locação de Bomba Rebaixamento", "Bomba de Rebaixamento de Lençol Freático", "MND", "Microperfuração Não Destrutiva", "HDD", "Hdd Furo Direcional", "Obras de Saneamento", "Saneamento Básico", "Solda PEAD", "Soldagem de Tubulação PEAD", "Infraestrutura"],
@@ -35,14 +30,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "pt_BR",
     url: "/",
-    title: "MASTERTOP EMPREENDIMENTOS | Engenharia, Construção e Tecnologia",
+    title: "Mastertop Empreendimentos | Engenharia, construção e tecnologia",
     description: "Referência nacional em engenharia de alta complexidade, construção civil, montagem de canteiros, engenharia elétrica e infraestrutura.",
-    siteName: "MASTERTOP EMPREENDIMENTOS",
+    siteName: SITE_NAME,
     images: [DEFAULT_OG_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: "MASTERTOP EMPREENDIMENTOS",
+    title: "Mastertop Empreendimentos",
     description: "Referência em engenharia e construção civil de alta complexidade.",
     images: [DEFAULT_OG_IMAGE.url],
   },
@@ -109,7 +104,7 @@ export default function RootLayout({
   return (
     <html
       lang="pt-BR"
-      className={`${inter.variable} ${montserrat.variable} h-full antialiased`}
+      className={`${manrope.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col relative">
         <script
@@ -122,7 +117,6 @@ export default function RootLayout({
         >
           Ir para o conteúdo
         </a>
-        <SiteBackground />
         {children}
         <WhatsAppButton />
       </body>

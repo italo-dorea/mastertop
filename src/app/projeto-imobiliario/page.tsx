@@ -5,7 +5,7 @@ import Footer from "@/components/Footer";
 import LoteamentoApp from "@/components/LoteamentoApp";
 
 export const metadata: Metadata = pageMeta({
-  title: "Projeto Imobiliário",
+  title: "Projeto imobiliário",
   description: "Ecofazenda Mucugê: 220 lotes de 1.000 m² em 33,5 hectares na região de Praia do Forte (BA). Consulte o mapa de lotes e reserve o seu.",
   path: "/projeto-imobiliario",
 });
@@ -15,7 +15,7 @@ export default function ProjetoImobiliario() {
     <>
       <Header />
       <main id="conteudo" className="flex-grow">
-        <section className="pt-44 sm:pt-56 md:pt-64 pb-16">
+        <section className="theme-light pt-32 sm:pt-40 pb-16">
           <div className="w-full px-4 sm:px-6 lg:px-8">
             <LoteamentoApp />
           </div>

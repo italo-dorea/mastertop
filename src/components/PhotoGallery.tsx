@@ -8,7 +8,7 @@ export default function PhotoGallery() {
   ];
 
   return (
-    <section className="py-2 bg-transparent">
+    <section className="theme-light py-2">
       <div className="w-full">
         <div className="grid grid-cols-2 md:grid-cols-4 auto-rows-[200px] gap-2">
           {photos.map((photo) => (

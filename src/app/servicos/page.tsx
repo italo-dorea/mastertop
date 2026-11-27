@@ -24,7 +24,7 @@ export default function Servicos() {
     <>
       <Header />
       <main id="conteudo" className="flex-grow">
-        <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
+        <section className="theme-navy pt-36 sm:pt-44 pb-16 text-center">
           <div className="max-w-4xl mx-auto px-4 py-10">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Serviços</h1>
             <p className="text-lg text-slate-400 font-sans animate-fade-in-up delay-100">
@@ -33,7 +33,7 @@ export default function Servicos() {
           </div>
         </section>
 
-        <section className="py-24 bg-transparent">
+        <section className="theme-light py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {servicesData.map((service, index) => {
@@ -41,7 +41,7 @@ export default function Servicos() {
                 return (
                   <div 
                     key={service.id} 
-                    className={`flex gap-6 bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl p-8 hover:bg-white/10 hover:border-mastertop-gold/30 transition-all duration-300 animate-scale-in ${
+                    className={`flex gap-6 bg-white shadow-sm border border-mastertop-blue/10 rounded-3xl p-8 hover:bg-white/10 hover:border-mastertop-gold/30 transition-all duration-300 animate-scale-in ${
                       index === 0 ? 'delay-100' : index === 1 ? 'delay-200' : index === 2 ? 'delay-300' : 'delay-400'
                     }`}
                   >

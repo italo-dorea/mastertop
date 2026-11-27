@@ -21,7 +21,7 @@ export default function ObrasSectionAccordion() {
   const visibleObras = isExpanded ? obras : obras.slice(0, INITIAL_COUNT);
 
   return (
-    <section className="py-24 bg-transparent" id="obras">
+    <section className="theme-cream py-24" id="obras">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 animate-fade-in-up">
@@ -41,7 +41,7 @@ export default function ObrasSectionAccordion() {
           {visibleObras.map((obra, index) => (
             <div
               key={obra.id}
-              className={`bg-mastertop-dark/50 border border-white/10 rounded-2xl overflow-hidden hover:border-mastertop-gold/30 transition-all duration-500 group animate-scale-in ${
+              className={`bg-white border border-mastertop-blue/10 shadow-sm rounded-2xl overflow-hidden hover:border-mastertop-gold/30 transition-all duration-500 group animate-scale-in ${
                 index === 0 ? 'delay-100' : index === 1 ? 'delay-200' : index === 2 ? 'delay-300' : 'delay-400'
               }`}
             >

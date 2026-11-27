@@ -34,19 +34,19 @@ export default function ScrollReveal({
   }, []);
 
   const transforms: Record<string, string> = {
-    up: "translate-y-8",
-    down: "-translate-y-8",
-    left: "translate-x-8",
-    right: "-translate-x-8",
-    scale: "scale-95",
+    up: "translate-y-16 blur-md",
+    down: "-translate-y-16 blur-md",
+    left: "translate-x-12 blur-md",
+    right: "-translate-x-12 blur-md",
+    scale: "scale-95 blur-md",
   };
 
   return (
     <div
       ref={ref}
-      className={`transition-all duration-700 ease-out ${
+      className={`transition-all duration-[900ms] ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none ${
         isVisible 
-          ? "opacity-100 translate-y-0 translate-x-0 scale-100" 
+          ? "opacity-100 translate-y-0 translate-x-0 scale-100 blur-0" 
           : `opacity-0 ${transforms[direction]}`
       } ${className}`}
       style={{ transitionDelay: `${delay}ms` }}

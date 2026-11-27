@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { pageMeta } from "@/lib/site";
+import DepthFrame from "@/components/DepthFrame";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import StatsCounter from "@/components/StatsCounter";
@@ -7,7 +8,7 @@ import ClientsSection from "@/components/ClientsSection";
 import homeData from "@/content/home.json";
 
 export const metadata: Metadata = pageMeta({
-  title: "Quem Somos",
+  title: "Quem somos",
   description: "Conheça a história, a missão, a visão, os valores, o compromisso com a sustentabilidade e a cultura de segurança da MASTERTOP EMPREENDIMENTOS.",
   path: "/institucional",
 });
@@ -17,7 +18,7 @@ export default function Sobre() {
     <>
       <Header />
       <main id="conteudo" className="flex-grow">
-        <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
+        <section className="theme-navy pt-36 sm:pt-44 pb-16 text-center">
           <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Quem Somos</h1>
             <p className="text-lg text-slate-300 font-sans animate-fade-in-up delay-100">
@@ -26,7 +27,7 @@ export default function Sobre() {
           </div>
         </section>
 
-        <section className="py-20">
+        <section className="theme-light py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 gap-16 items-center">
               <div>
@@ -44,7 +45,8 @@ export default function Sobre() {
                   </p>
                 </div>
               </div>
-              <div className="rounded-2xl h-64 sm:h-80 md:h-96 relative overflow-hidden shadow-lg">
+              <DepthFrame side="left" className="">
+                <div className="rounded-2xl h-64 sm:h-80 md:h-96 relative overflow-hidden shadow-lg">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800&auto=format&fit=crop&fm=webp"
                   alt="Construção Civil MASTERTOP"
@@ -52,12 +54,13 @@ export default function Sobre() {
                 />
                 <div className="absolute inset-0 bg-mastertop-dark/10"></div>
               </div>
+              </DepthFrame>
             </div>
           </div>
         </section>
 
         {/* Missão, Visão e Valores */}
-        <section id="missao" className="py-20 bg-mastertop-blue/20 backdrop-blur-md border-y border-white/10 scroll-mt-24">
+        <section id="missao" className="theme-cream py-20 scroll-mt-28">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <h2 className="text-3xl font-heading font-bold text-white animate-fade-in-up">
@@ -103,10 +106,11 @@ export default function Sobre() {
         </section>
 
         {/* Sustentabilidade */}
-        <section id="sustentabilidade" className="py-20 bg-transparent scroll-mt-24">
+        <section id="sustentabilidade" className="theme-light py-20 scroll-mt-28">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 gap-16 items-center">
-              <div className="rounded-2xl h-64 sm:h-80 md:h-96 relative overflow-hidden shadow-lg md:order-2">
+              <DepthFrame side="right" className="md:order-2">
+                <div className="rounded-2xl h-64 sm:h-80 md:h-96 relative overflow-hidden shadow-lg">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?q=80&w=800&auto=format&fit=crop&fm=webp"
                   alt="Sustentabilidade e Natureza"
@@ -114,6 +118,7 @@ export default function Sobre() {
                 />
                 <div className="absolute inset-0 bg-emerald-950/10"></div>
               </div>
+              </DepthFrame>
               <div className="md:order-1">
                 <h2 className="text-emerald-700 font-subheading text-sm font-bold tracking-widest uppercase mb-3 animate-fade-in-up">Sustentabilidade</h2>
                 <h3 className="text-3xl font-heading font-bold mb-6 bg-gradient-to-r from-emerald-800 to-teal-600 bg-clip-text text-transparent animate-fade-in-up delay-100">
@@ -128,10 +133,11 @@ export default function Sobre() {
         </section>
 
         {/* Inovação */}
-        <section id="inovacao" className="py-20 bg-mastertop-blue/20 backdrop-blur-md border-y border-white/10 scroll-mt-24">
+        <section id="inovacao" className="theme-cream py-20 scroll-mt-28">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid md:grid-cols-2 gap-16 items-center">
-              <div className="rounded-2xl h-64 sm:h-80 md:h-96 relative overflow-hidden shadow-lg">
+              <DepthFrame side="left" className="">
+                <div className="rounded-2xl h-64 sm:h-80 md:h-96 relative overflow-hidden shadow-lg">
                 <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=800&auto=format&fit=crop&fm=webp"
                   alt="Tecnologia e Engenharia Moderna"
@@ -139,6 +145,7 @@ export default function Sobre() {
                 />
                 <div className="absolute inset-0 bg-mastertop-blue/10"></div>
               </div>
+              </DepthFrame>
               <div>
                 <h2 className="text-mastertop-blue font-subheading text-sm font-bold tracking-widest uppercase mb-3 animate-fade-in-up">Inovação</h2>
                 <h3 className="text-3xl font-heading font-bold mb-6 text-white animate-fade-in-up delay-100">

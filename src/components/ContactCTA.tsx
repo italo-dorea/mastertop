@@ -1,62 +1,64 @@
-import { Phone, Mail, ArrowRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import ScrollReveal from "./ScrollReveal";
+
+const CONTACTS = [
+  {
+    label: "WhatsApp",
+    value: "(71) 99945-4369",
+    href: "https://wa.me/5571999454369",
+    external: true,
+    valueClass: "text-2xl sm:text-3xl",
+  },
+  {
+    label: "E-mail",
+    value: "comercial@mastertopempreendimentos.com.br",
+    href: "mailto:comercial@mastertopempreendimentos.com.br",
+    external: false,
+    valueClass: "text-sm min-[400px]:text-base sm:text-xl break-all",
+  },
+];
 
 export default function ContactCTA() {
   return (
-    <section className="py-20 bg-transparent relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <ScrollReveal direction="up">
-          <div className="bg-mastertop-dark/80 border border-white/10 rounded-3xl overflow-hidden shadow-2xl relative hover:border-white/20 transition-all duration-500">
-            
-            {/* Background pattern/overlay */}
-            <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
-            
-            <div className="grid grid-cols-1 lg:grid-cols-2 p-10 md:p-16 gap-12 relative z-10">
-              <ScrollReveal direction="left" delay={100}>
-                <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-4 hover:text-mastertop-light transition-colors duration-300">Vamos conversar?</h2>
-                <p className="hidden sm:block text-slate-400 font-sans text-lg mb-8 max-w-md">
-                  Quer saber mais sobre nossas entregas, tirar dúvidas ou propor uma parceria? Estamos à disposição para ouvir você.
-                </p>
-                <h3 className="text-lg sm:text-xl font-heading text-mastertop-gold font-bold mb-2">Uma reputação construída com transparência e eficácia</h3>
-              </ScrollReveal>
-              
-              <ScrollReveal direction="right" delay={200}>
-                <div className="flex flex-col justify-center divide-y divide-white/10 sm:divide-y-0 sm:space-y-6">
-                  <a
-                    href="https://wa.me/5571999454369"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-4 py-4 sm:gap-6 sm:p-6 sm:bg-white/5 sm:border sm:border-white/10 sm:rounded-2xl sm:hover:-translate-y-1 sm:hover:bg-white/10 transition-all duration-300 group"
-                  >
-                    <div className="w-9 h-9 sm:w-14 sm:h-14 flex items-center justify-center text-mastertop-gold shrink-0 sm:bg-white/10 sm:border sm:border-white/20 rounded-full group-hover:scale-110 transition-transform duration-300">
-                      <Phone size={18} className="sm:hidden" />
-                      <Phone size={24} className="hidden sm:block" />
-                    </div>
-                    <div className="flex flex-col gap-0.5 sm:gap-1 min-w-0 flex-1">
-                      <div className="text-slate-400 text-[0.7rem] sm:text-sm font-sans uppercase tracking-wide">WhatsApp</div>
-                      <div className="text-white font-heading font-bold text-sm sm:text-xl group-hover:text-mastertop-gold transition-colors whitespace-nowrap">(71) 99945-4369</div>
-                    </div>
-                    <ArrowRight size={16} className="text-slate-400 group-hover:text-mastertop-gold group-hover:translate-x-1 transition-all sm:hidden" />
-                  </a>
+    <section className="theme-navy relative overflow-hidden py-16 sm:py-24">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-20 lg:px-8">
+        <ScrollReveal direction="left">
+          <h2 className="text-3xl font-bold leading-tight text-white [text-wrap:balance] sm:text-4xl md:text-5xl">
+            Vamos conversar?
+          </h2>
+          <p className="mt-5 max-w-[34rem] text-base leading-relaxed text-slate-300 [text-wrap:pretty] sm:text-lg">
+            Quer saber mais sobre nossas entregas, tirar dúvidas ou propor uma parceria? Estamos à disposição para ouvir você.
+          </p>
+          <p className="mt-8 max-w-[34rem] text-lg font-bold leading-snug text-mastertop-gold !text-left [text-wrap:balance] sm:text-xl">
+            Uma reputação construída com transparência e eficácia
+          </p>
+        </ScrollReveal>
 
-                  <a
-                    href="mailto:comercial@mastertopempreendimentos.com.br"
-                    className="flex items-center gap-4 py-4 sm:gap-6 sm:p-6 sm:bg-white/5 sm:border sm:border-white/10 sm:rounded-2xl sm:hover:-translate-y-1 sm:hover:bg-white/10 transition-all duration-300 group"
-                  >
-                    <div className="w-9 h-9 sm:w-14 sm:h-14 flex items-center justify-center text-mastertop-gold shrink-0 sm:bg-white/10 sm:border sm:border-white/20 rounded-full group-hover:scale-110 transition-transform duration-300">
-                      <Mail size={18} className="sm:hidden" />
-                      <Mail size={24} className="hidden sm:block" />
-                    </div>
-                    <div className="flex flex-col gap-0.5 sm:gap-1 min-w-0 flex-1">
-                      <div className="text-slate-400 text-[0.7rem] sm:text-sm font-sans uppercase tracking-wide">E-mail</div>
-                      <div className="text-white font-heading font-bold text-xs sm:text-sm group-hover:text-mastertop-gold transition-colors break-words">comercial@mastertopempreendimentos.com.br</div>
-                    </div>
-                    <ArrowRight size={16} className="text-slate-400 group-hover:text-mastertop-gold group-hover:translate-x-1 transition-all sm:hidden" />
-                  </a>
-                </div>
-              </ScrollReveal>
-            </div>
-          </div>
+        <ScrollReveal direction="right" delay={150}>
+          <ul className="divide-y divide-white/15 border-y border-white/15">
+            {CONTACTS.map((c) => (
+              <li key={c.label}>
+                <a
+                  href={c.href}
+                  {...(c.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="group flex items-end justify-between gap-4 py-6 transition-colors duration-500 hover:text-mastertop-gold sm:py-8"
+                >
+                  <span className="min-w-0">
+                    <span className="block text-xs font-bold uppercase tracking-widest text-mastertop-gold">
+                      {c.label}
+                    </span>
+                    <span className={`mt-2 block font-bold leading-tight text-white transition-colors duration-500 group-hover:text-mastertop-gold ${c.valueClass}`}>
+                      {c.value}
+                    </span>
+                  </span>
+                  <ArrowUpRight
+                    className="mb-1 h-6 w-6 shrink-0 text-white/60 transition-all duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-mastertop-gold"
+                    aria-hidden="true"
+                  />
+                </a>
+              </li>
+            ))}
+          </ul>
         </ScrollReveal>
       </div>
     </section>

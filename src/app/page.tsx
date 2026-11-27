@@ -32,17 +32,13 @@ export default function Home() {
         <ClientsSection />
         
         {/* 4. Atuação / Serviços */}
-        <div className="bg-mastertop-blue/20 backdrop-blur-md border-y border-white/10 py-2">
-          <ServicesGrid services={servicosData} />
-        </div>
+        <ServicesGrid services={servicosData} />
         
         {/* 5. Estatísticas */}
         <StatsCounter stats={homeData.stats} />
 
         {/* 6. Obras (Accordion) */}
-        <div className="bg-mastertop-blue/20 backdrop-blur-md border-y border-white/10">
-          <ObrasSectionAccordion />
-        </div>
+        <ObrasSectionAccordion />
         
         {/* 7. Contato CTA ("Vamos conversar?") */}
         <ContactCTA />
