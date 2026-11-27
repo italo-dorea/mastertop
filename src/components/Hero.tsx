@@ -53,7 +53,9 @@ export default function Hero({ title, subtitle, ctaText, ctaLink }: HeroProps) {
             <DepthFrame side="left">
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
                 <img
-                  src="/images/obras/obra-escoramento-metalico.webp"
+                  src="/images/obras/obra-escoramento-metalico-800.webp"
+                  srcSet="/images/obras/obra-escoramento-metalico-520.webp 520w, /images/obras/obra-escoramento-metalico-800.webp 800w, /images/obras/obra-escoramento-metalico.webp 1040w"
+                  sizes="(min-width: 1024px) 560px, calc(100vw - 32px)"
                   alt="Obra de escoramento metálico da Mastertop"
                   width={1040}
                   height={780}
