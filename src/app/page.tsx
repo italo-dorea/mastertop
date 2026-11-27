@@ -16,7 +16,7 @@ export default function Home() {
   return (
     <>
       <Header />
-      <main className="flex-grow">
+      <main id="conteudo" className="flex-grow">
         {/* 1. Hero */}
         <Hero 
           title={homeData.hero.title}

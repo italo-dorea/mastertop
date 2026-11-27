@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import servicesData from "@/content/servicos.json";
@@ -12,16 +13,17 @@ const IconMap: Record<string, React.ElementType> = {
   default: Wrench,
 };
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Serviços",
   description: "Serviços especializados em engenharia elétrica, infraestrutura para plataformas petrolíferas, soluções geotérmicas e tecnologia automobilística.",
-};
+  path: "/servicos",
+});
 
 export default function Servicos() {
   return (
     <>
       <Header />
-      <main className="flex-grow">
+      <main id="conteudo" className="flex-grow">
         <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
           <div className="max-w-4xl mx-auto px-4 py-10">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Serviços</h1>

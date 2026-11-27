@@ -1,18 +1,20 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PhoneMaskInput from "@/components/PhoneMaskInput";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Trabalhe Conosco",
   description: "Faça parte da equipe que constrói o futuro da infraestrutura e engenharia. Envie seu currículo para a MASTERTOP EMPREENDIMENTOS.",
-};
+  path: "/trabalhe-conosco",
+});
 
 export default function TrabalheConosco() {
   return (
     <>
       <Header />
-      <main className="flex-grow">
+      <main id="conteudo" className="flex-grow">
         <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
           <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Trabalhe Conosco</h1>
@@ -56,7 +58,7 @@ export default function TrabalheConosco() {
                   </div>
                   <div>
                     <label htmlFor="curriculo" className="block text-sm font-medium text-slate-300 mb-1">
-                      Anexar Currículo <span className="text-slate-500 font-normal">(PDF, DOC ou DOCX — máx. 5MB)</span>
+                      Anexar Currículo <span className="text-slate-400 font-normal">(PDF, DOC ou DOCX — máx. 5MB)</span>
                     </label>
                     <div className="relative">
                       <input

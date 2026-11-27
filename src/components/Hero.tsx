@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { ArrowRight, Play } from "lucide-react";
-import ScrollReveal from "./ScrollReveal";
 
 interface HeroProps {
   title: string;
@@ -17,7 +16,7 @@ export default function Hero({ title, subtitle, ctaText, ctaLink }: HeroProps) {
           
           {/* Text Content */}
           <div className="order-2 lg:order-1">
-            <ScrollReveal direction="left">
+            <div>
               <div className="flex items-center gap-3 mb-3">
                 <span className="text-mastertop-gold font-subheading text-sm font-bold tracking-widest uppercase">
                   Engenharia & Construção
@@ -27,19 +26,19 @@ export default function Hero({ title, subtitle, ctaText, ctaLink }: HeroProps) {
               <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-heading font-extrabold tracking-tight max-w-xl leading-tight text-white">
                 {title}
               </h1>
-            </ScrollReveal>
+            </div>
             
-            <ScrollReveal direction="left" delay={150}>
+            <div className="animate-fade-in-up delay-100">
               <p className="mt-8 text-base sm:text-lg text-slate-300 max-w-lg font-sans leading-relaxed">
                 {subtitle}
               </p>
-            </ScrollReveal>
+            </div>
             
-            <ScrollReveal direction="left" delay={300}>
+            <div className="animate-fade-in-up delay-200">
               <div className="mt-10 flex flex-wrap items-center gap-4">
                 <Link
                   href={ctaLink}
-                  className="group flex items-center gap-2 rounded-xl bg-mastertop-gold px-8 py-4 text-sm font-bold uppercase tracking-wider text-white shadow-lg hover:bg-white hover:text-mastertop-dark hover:scale-105 transition-all duration-300"
+                  className="group flex items-center gap-2 rounded-xl bg-mastertop-gold px-8 py-4 text-sm font-bold uppercase tracking-wider text-mastertop-dark shadow-lg hover:bg-white hover:text-mastertop-dark hover:scale-105 transition-all duration-300"
                 >
                   {ctaText}
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
@@ -52,7 +51,7 @@ export default function Hero({ title, subtitle, ctaText, ctaLink }: HeroProps) {
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                 </Link>
               </div>
-            </ScrollReveal>
+            </div>
           </div>
         </div>
       </div>

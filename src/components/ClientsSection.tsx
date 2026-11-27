@@ -27,7 +27,7 @@ export default function ClientsSection() {
               <div
                 className="group relative bg-white rounded-2xl p-8 flex items-center justify-center h-32 border border-white/20 hover:border-mastertop-gold/40 hover:shadow-[0_0_30px_rgba(217,160,54,0.1)] hover:-translate-y-1 transition-all duration-500"
               >
-                <img
+                <img loading="lazy" decoding="async"
                   src={client.logo}
                   alt={client.name}
                   className="max-w-[160px] max-h-[60px] object-contain group-hover:scale-110 transition-transform duration-500"

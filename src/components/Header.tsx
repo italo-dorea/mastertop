@@ -15,18 +15,19 @@ export default function Header() {
         {/* Logo */}
         <Link href="/" className="hover:opacity-90 transition-opacity bg-white p-2 rounded-lg shadow-sm">
           <Image
-            src="/logo-app.png"
+            src="/logo-app.webp"
             alt="Mastertop Empreendimentos"
             width={160}
-            height={60}
-            className="object-contain"
+            height={88}
+            className="object-contain h-auto w-[120px] sm:w-[160px]"
+            priority
           />
         </Link>
 
         {/* Contact Info */}
         <div className="hidden md:flex items-center gap-8 text-sm">
           <div className="flex gap-4 items-center">
-            <a href="https://www.instagram.com/mastertopempreendimentos/" target="_blank" rel="noopener noreferrer" className="hover:text-mastertop-gold transition-colors">
+            <a href="https://www.instagram.com/mastertopempreendimentos/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Mastertop" className="hover:text-mastertop-gold transition-colors">
               <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-instagram"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>
             </a>
           </div>
@@ -36,7 +37,7 @@ export default function Header() {
               <Phone size={16} className="text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="text-[0.65rem] font-bold uppercase tracking-wider text-white/60">WhatsApp</span>
+              <span className="text-[0.65rem] font-bold uppercase tracking-wider text-white/75">WhatsApp</span>
               <span className="font-bold text-white">(71) 99945-4369</span>
             </div>
           </a>
@@ -46,7 +47,7 @@ export default function Header() {
               <Mail size={16} className="text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="text-[0.65rem] font-bold uppercase tracking-wider text-white/60">E-mail</span>
+              <span className="text-[0.65rem] font-bold uppercase tracking-wider text-white/75">E-mail</span>
               <span className="font-bold text-white">comercial@mastertopempreendimentos.com.br</span>
             </div>
           </a>

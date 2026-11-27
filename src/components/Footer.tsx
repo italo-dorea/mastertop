@@ -11,12 +11,11 @@ export default function Footer() {
           <div className="md:col-span-1">
             <div className="flex flex-col mb-4 bg-white p-2 rounded-lg inline-block shadow-sm">
               <Image
-                src="/logo-app.png"
+                src="/logo-app.webp"
                 alt="Logo Mastertop Empreendimentos"
                 width={200}
                 height={80}
                 className="h-16 w-auto object-contain"
-                priority
               />
             </div>
             <p className="text-slate-400 text-sm max-w-sm mt-4 leading-relaxed font-sans">

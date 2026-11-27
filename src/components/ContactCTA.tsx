@@ -33,10 +33,10 @@ export default function ContactCTA() {
                       <Phone size={24} className="hidden sm:block" />
                     </div>
                     <div className="flex flex-col gap-0.5 sm:gap-1 min-w-0 flex-1">
-                      <div className="text-slate-500 text-[0.7rem] sm:text-sm font-sans uppercase tracking-wide">WhatsApp</div>
+                      <div className="text-slate-400 text-[0.7rem] sm:text-sm font-sans uppercase tracking-wide">WhatsApp</div>
                       <div className="text-white font-heading font-bold text-sm sm:text-xl group-hover:text-mastertop-gold transition-colors whitespace-nowrap">(71) 99945-4369</div>
                     </div>
-                    <ArrowRight size={16} className="text-slate-500 group-hover:text-mastertop-gold group-hover:translate-x-1 transition-all sm:hidden" />
+                    <ArrowRight size={16} className="text-slate-400 group-hover:text-mastertop-gold group-hover:translate-x-1 transition-all sm:hidden" />
                   </a>
 
                   <a
@@ -48,10 +48,10 @@ export default function ContactCTA() {
                       <Mail size={24} className="hidden sm:block" />
                     </div>
                     <div className="flex flex-col gap-0.5 sm:gap-1 min-w-0 flex-1">
-                      <div className="text-slate-500 text-[0.7rem] sm:text-sm font-sans uppercase tracking-wide">E-mail</div>
+                      <div className="text-slate-400 text-[0.7rem] sm:text-sm font-sans uppercase tracking-wide">E-mail</div>
                       <div className="text-white font-heading font-bold text-xs sm:text-sm group-hover:text-mastertop-gold transition-colors break-words">comercial@mastertopempreendimentos.com.br</div>
                     </div>
-                    <ArrowRight size={16} className="text-slate-500 group-hover:text-mastertop-gold group-hover:translate-x-1 transition-all sm:hidden" />
+                    <ArrowRight size={16} className="text-slate-400 group-hover:text-mastertop-gold group-hover:translate-x-1 transition-all sm:hidden" />
                   </a>
                 </div>
               </ScrollReveal>

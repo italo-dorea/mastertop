@@ -1,19 +1,21 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { Mail, MapPin, Phone } from "lucide-react";
 import PhoneMaskInput from "@/components/PhoneMaskInput";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Fale Conosco",
   description: "Entre em contato com a equipe comercial e técnica da MASTERTOP EMPREENDIMENTOS. Solicite orçamentos, tire dúvidas ou faça parcerias.",
-};
+  path: "/contato",
+});
 
 export default function Contato() {
   return (
     <>
       <Header />
-      <main className="flex-grow">
+      <main id="conteudo" className="flex-grow">
         <section className="bg-mastertop-blue/20 backdrop-blur-md border-b border-white/10 pt-36 sm:pt-48 md:pt-64 pb-20 text-center">
           <div className="max-w-4xl mx-auto px-4">
             <h1 className="text-4xl md:text-5xl font-heading font-medium mb-6 text-white animate-fade-in-up">Fale Conosco</h1>

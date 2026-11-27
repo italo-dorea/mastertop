@@ -13,8 +13,8 @@ export default function AboutSection() {
           
           <ScrollReveal direction="left" className="order-2 lg:order-1 relative">
             <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3] border border-white/10 group">
-               <img
-                 src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=800&auto=format&fit=crop"
+               <img loading="lazy" decoding="async"
+                 src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=800&auto=format&fit=crop&fm=webp"
                  alt="Canteiro de Obras MASTERTOP"
                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                />
